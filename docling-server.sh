@@ -2,7 +2,7 @@
 set -eu
 
 if command -v nvidia-smi >/dev/null 2>&1 && nvidia-smi -L >/dev/null 2>&1; then
-  IMAGE=quay.io/docling-project/docling-serve-cu128
+  IMAGE=quay.io/docling-project/docling-serve-cu13:mains
   GPU_FLAGS="--gpus all"
 else
   IMAGE=quay.io/docling-project/docling-serve-cpu
